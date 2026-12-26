@@ -153,7 +153,6 @@ npm pack --dry-run
 | [docs/fr/user-guide-101.md](./docs/fr/user-guide-101.md) | Guide de démarrage rapide pour débutants (`v1.0.0`) |
 | [docs/fr/design-v2-universal.md](./docs/fr/design-v2-universal.md) | Architecture universelle en oignon et spécification d'implémentation (`v1.0.0`) |
 | [docs/fr/design-explained-101.md](./docs/fr/design-explained-101.md) | Explication simple de la conception module par module (`v1.0.0`) |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *Archive historique* : première ébauche v1 (chinois) |
 
 ## Rétrocompatibilité (depuis `@muxiao/wheelbarrow` / `trajectory-harvester`)
 

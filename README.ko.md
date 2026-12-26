@@ -148,12 +148,11 @@ npm pack --dry-run
 
 | 문서 | 설명 |
 | :--- | :--- |
-| [NAMESTORY.md](./docs/ko/NAMESTORY.md) | 왜 이름이 "Wheelbarrow(小推车)"인가요? — 1948년 화이하이 전역 이야기 ([6개 언어](./docs/en/NAMESTORY.md)) |
-| [MANIFESTO.md](./docs/ko/MANIFESTO.md) | 법적 구속력이 없는 작성자의 입장 선언 ([6개 언어](./docs/en/MANIFESTO.md)) |
+| [NAMESTORY.md](./docs/ko/NAMESTORY.md) | 왜 이름이 "Wheelbarrow(小推车)"인가요? — 1948년 화이하이 전역 이야기 ([6개 언어](./docs/ko/NAMESTORY.md)) |
+| [MANIFESTO.md](./docs/ko/MANIFESTO.md) | 법적 구속력이 없는 작성자의 입장 선언 ([6개 언어](./docs/ko/MANIFESTO.md)) |
 | [docs/ko/user-guide-101.md](./docs/ko/user-guide-101.md) | 입문자용 빠른 시작 가이드 (`v1.0.0`) |
 | [docs/ko/design-v2-universal.md](./docs/ko/design-v2-universal.md) | 범용 양파 아키텍처 및 구현 명세서 (`v1.0.0`) |
 | [docs/ko/design-explained-101.md](./docs/ko/design-explained-101.md) | 모듈별로 쉽게 풀어쓴 설계 해설서 (`v1.0.0`) |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *과거 아카이브*: 초기 v1 초안 (중국어) |
 
 ## 하위 호환성 (`@muxiao/wheelbarrow` / `trajectory-harvester`에서 업그레이드)
 

@@ -3,7 +3,7 @@
 # Architecture et spécification d'ingénierie Wheelbarrow v2 (Universelle · `v1.0.0`)
 
 > **Projet** : **Wheelbarrow (小推车)** (npm : **`wheelbarrowforall`**, GitHub : `MUXIAO-27/wheelbarrowforall`, version stable : **`v1.0.0`**)  
-> **Évolution** : réarchitecturé à partir de [design-v1-dsh-antigravity.md](../archive/design-v1-dsh-antigravity.md) (archive historique, chinois) autour des principes suivants : **indépendance vis-à-vis des Harness A et B, résilience en couches d'oignon, fidélité à a priori minimal, stockage sans perte Brotli q6 par défaut, confidentialité par liste noire à 3 couches + portes de conformité ②/④, `setup` en une étape + rapport quotidien à 22:00 (avec utilisation du disque), et export sur 4 pistes**.  
+> **Évolution** : conçu autour des principes suivants : **indépendance vis-à-vis des Harness A et B, résilience en couches d'oignon, fidélité à a priori minimal, stockage sans perte Brotli q6 par défaut, confidentialité par liste noire à 3 couches + portes de conformité ②/④, `setup` en une étape + rapport quotidien à 22:00 (avec utilisation du disque), et export sur 4 pistes**.  
 > **Statut** : toutes les capacités M1–M3 et fonctionnalités v0.4.0–v1.0.0 — stockage Brotli q6 par défaut (`trajectory.atif.jsonl.br`, `blobs/*.br`), consolidation `sync_events`, déduplication `tool_catalogs`, checkpointing SQLite WAL automatique, auto-compaction au démarrage MCP et `wheelbarrow compact` / `wheelbarrow_compact`, export `--gzip` et `--trim-shell-logs` sécurisé, **13 outils MCP `wheelbarrow_*`** (Stdio + Streamable HTTP avec synchro intégrée 5 min et rapport 22:00), portes de conformité ②/④ et documentation complète en 6 langues — sont **livrées dans `v1.0.0`**. L'invocation automatisée en sous-processus des parseurs communautaires et le M4 Local Eval Replay restent sur la feuille de route.  
 > **Remarque** : les vérifications de licences de dépôts s'appliquent strictement aux **dépendances open source embarquées/référencées** (bloquant les clauses non-OSI). Pour la position personnelle de l'auteur et l'histoire du nom du projet, voir [MANIFESTO.md](./MANIFESTO.md) et [NAMESTORY.md](./NAMESTORY.md).
 
@@ -290,8 +290,7 @@ wheelbarrowforall/
 ├── scripts/                  # clean-dist.mjs / check-licenses.ts / smoke-dist.ts
 ├── tests/                    # 6 test suites (31 tests)
 ├── docs/
-│   ├── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
-│   └── archive/              # Historical archive: design-v1-dsh-antigravity.md
+│   └── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
 ├── LICENSE                   # Pure standard MIT License (© 2026 MUXIAO)
 ├── MANIFESTO.md              # Non-binding author stance
 ├── NAMESTORY.md              # The 1948 Huaihai Campaign wheelbarrow story

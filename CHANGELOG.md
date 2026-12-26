@@ -5,7 +5,7 @@
 ### Changed & Added
 - **First stable release (`v1.0.0`) — npm package renamed to `wheelbarrowforall`** (unscoped short name, zero runtime dependencies, Node.js `>= 22.5.0`). `KNOWN_PKG_NAMES` keeps backwards compatibility with `@muxiao/wheelbarrow` and legacy names.
 - **Project Manifesto & Name Story**: kept `LICENSE` as pure unmodified standard MIT (`Copyright (c) 2026 MUXIAO`) to preserve GitHub's MIT license detection, and added bundled [`MANIFESTO.md`](./MANIFESTO.md) (author's non-binding open-source distillation stance) and [`NAMESTORY.md`](./NAMESTORY.md) (the 1948 Huaihai Campaign wheelbarrow story) in all 6 languages.
-- **Full 6-language documentation suite**: published synchronized READMEs (`README.md`, `README.zh-CN.md`, `README.fr.md`, `README.ru.md`, `README.ja.md`, `README.ko.md`) and symmetric `docs/<lang>/` folders (`MANIFESTO.md`, `NAMESTORY.md`, `user-guide-101.md`, `design-v2-universal.md`, `design-explained-101.md`) with top language-switcher bars. Archived the historical v1 draft under `docs/archive/design-v1-dsh-antigravity.md`.
+- **Full 6-language documentation suite**: published synchronized READMEs (`README.md`, `README.zh-CN.md`, `README.fr.md`, `README.ru.md`, `README.ja.md`, `README.ko.md`) and symmetric `docs/<lang>/` folders (`MANIFESTO.md`, `NAMESTORY.md`, `user-guide-101.md`, `design-v2-universal.md`, `design-explained-101.md`) with top language-switcher bars.
 
 ## [0.5.0] - 2026-12-26
 

@@ -153,7 +153,6 @@ npm pack --dry-run
 | [docs/en/user-guide-101.md](./docs/en/user-guide-101.md) | Beginner-friendly quick-start guide (`v1.0.0`) |
 | [docs/en/design-v2-universal.md](./docs/en/design-v2-universal.md) | Universal onion architecture & implementation spec (`v1.0.0`) |
 | [docs/en/design-explained-101.md](./docs/en/design-explained-101.md) | Plain-language module-by-module design walkthrough (`v1.0.0`) |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *Historical archive*: early v1 draft (Chinese) |
 
 ## Backwards Compatibility (from `@muxiao/wheelbarrow` / `trajectory-harvester`)
 

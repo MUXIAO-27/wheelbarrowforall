@@ -3,7 +3,7 @@
 # Wheelbarrow v2 Architecture & Engineering Spec (Universal · `v1.0.0`)
 
 > **Project**: **Wheelbarrow (小推车)** (npm: **`wheelbarrowforall`**, GitHub: `MUXIAO-27/wheelbarrowforall`, stable release: **`v1.0.0`**)  
-> **Evolution**: Re-architected from [design-v1-dsh-antigravity.md](../archive/design-v1-dsh-antigravity.md) (historical archive, Chinese) around: **harness-agnostic A & B, onion-layered resilience, minimal-prior fidelity, default Brotli q6 lossless storage, 3-layer blacklist privacy + compliance Gates ②/④, one-step `setup` + daily 22:00 reporting (with disk usage), and 4-track export**.  
+> **Evolution**: Architected around: **harness-agnostic A & B, onion-layered resilience, minimal-prior fidelity, default Brotli q6 lossless storage, 3-layer blacklist privacy + compliance Gates ②/④, one-step `setup` + daily 22:00 reporting (with disk usage), and 4-track export**.  
 > **Status**: All M1–M3 capabilities and v0.4.0–v1.0.0 features—default Brotli q6 storage (`trajectory.atif.jsonl.br`, `blobs/*.br`), `sync_events` consolidation, `tool_catalogs` deduplication, automatic SQLite WAL checkpointing, MCP startup auto-compaction & `wheelbarrow compact` / `wheelbarrow_compact`, export `--gzip` & safe `--trim-shell-logs`, **13 `wheelbarrow_*` MCP tools** (Stdio + Streamable HTTP with built-in 5-min sync & 22:00 report), compliance Gates ②/④, and full 6-language documentation—are **shipped in `v1.0.0`**. Automated community parser subprocess invocation and M4 Local Eval Replay remain on the roadmap.  
 > **Notice**: Repository license checks apply strictly to **bundled/referenced open-source dependencies** (blocking non-OSI riders). For the author's personal stance and the project's naming story, see [MANIFESTO.md](./MANIFESTO.md) and [NAMESTORY.md](./NAMESTORY.md).
 
@@ -290,8 +290,7 @@ wheelbarrowforall/
 ├── scripts/                  # clean-dist.mjs / check-licenses.ts / smoke-dist.ts
 ├── tests/                    # 6 test suites (31 tests)
 ├── docs/
-│   ├── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
-│   └── archive/              # Historical archive: design-v1-dsh-antigravity.md
+│   └── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
 ├── LICENSE                   # Pure standard MIT License (© 2026 MUXIAO)
 ├── MANIFESTO.md              # Non-binding author stance
 ├── NAMESTORY.md              # The 1948 Huaihai Campaign wheelbarrow story

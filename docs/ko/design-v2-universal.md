@@ -3,7 +3,7 @@
 # Wheelbarrow v2 아키텍처 및 엔지니어링 명세서 (범용 · `v1.0.0`)
 
 > **프로젝트**: **Wheelbarrow (小推车)** (npm: **`wheelbarrowforall`**, GitHub: `MUXIAO-27/wheelbarrowforall`, 안정 릴리스: **`v1.0.0`**)  
-> **진화 과정**: [design-v1-dsh-antigravity.md](../archive/design-v1-dsh-antigravity.md)(과거 아카이브, 중국어)를 다음 원칙을 중심으로 재설계했습니다: **하니스 무관 A & B, 양파 계층 복원력, 최소 사전 가정(minimal-prior) 충실도, 기본 Brotli q6 무손실 스토리지, 3계층 블랙리스트 프라이버시 + 컴플라이언스 Gate ②/④, 원스텝 `setup` + 매일 22:00 리포팅(디스크 사용량 포함), 4-트랙 내보내기**.  
+> **진화 과정**: 다음 원칙을 중심으로 설계되었습니다: **하니스 무관 A & B, 양파 계층 복원력, 최소 사전 가정(minimal-prior) 충실도, 기본 Brotli q6 무손실 스토리지, 3계층 블랙리스트 프라이버시 + 컴플라이언스 Gate ②/④, 원스텝 `setup` + 매일 22:00 리포팅(디스크 사용량 포함), 4-트랙 내보내기**.  
 > **상태**: 모든 M1–M3 기능과 v0.4.0–v1.0.0 기능 — 기본 Brotli q6 스토리지(`trajectory.atif.jsonl.br`, `blobs/*.br`), `sync_events` 통합, `tool_catalogs` 중복 제거, 자동 SQLite WAL 체크포인트, MCP 시작 시 자동 압축 및 `wheelbarrow compact` / `wheelbarrow_compact`, 내보내기 `--gzip` 및 안전한 `--trim-shell-logs`, **`wheelbarrow_*` MCP 도구 13개**(Stdio + 내장 5분 동기화 & 22:00 리포트가 포함된 Streamable HTTP), 컴플라이언스 Gate ②/④, 6개 언어 전체 문서 — 가 **`v1.0.0`에 배포 완료**되었습니다. 자동 커뮤니티 파서 서브프로세스 호출과 M4 Local Eval Replay는 로드맵에 남아 있습니다.  
 > **고지**: 저장소 라이선스 검사는 **번들/참조되는 오픈소스 의존성**에만 엄격하게 적용됩니다(비-OSI 부속 조항 차단). 작성자의 개인적 입장과 프로젝트 이름 이야기는 [MANIFESTO.md](./MANIFESTO.md) 및 [NAMESTORY.md](./NAMESTORY.md)를 참조하세요.
 
@@ -290,8 +290,7 @@ wheelbarrowforall/
 ├── scripts/                  # clean-dist.mjs / check-licenses.ts / smoke-dist.ts
 ├── tests/                    # 테스트 스위트 6개 (테스트 31개)
 ├── docs/
-│   ├── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6개 언어 문서 (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
-│   └── archive/              # 과거 아카이브: design-v1-dsh-antigravity.md
+│   └── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6개 언어 문서 (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
 ├── LICENSE                   # 순수 표준 MIT License (© 2026 MUXIAO)
 ├── MANIFESTO.md              # 법적 구속력 없는 작성자 입장
 ├── NAMESTORY.md              # 1948년 화이하이 전역 손수레 이야기

@@ -3,7 +3,7 @@
 # Wheelbarrow v2 アーキテクチャおよびエンジニアリング仕様（汎用版・`v1.0.0`）
 
 > **プロジェクト**: **Wheelbarrow（小推車）**（npm: **`wheelbarrowforall`**、GitHub: `MUXIAO-27/wheelbarrowforall`、安定リリース: **`v1.0.0`**）  
-> **沿革**: [design-v1-dsh-antigravity.md](../archive/design-v1-dsh-antigravity.md)（歴史的アーカイブ・中国語）から、以下の柱を中心に再設計: **A・B 両側のハーネス非依存、オニオン層による更新耐性、最小事前知識（Minimal-Prior）の忠実性、デフォルトの Brotli q6 可逆圧縮ストレージ、3 層ブラックリストによるプライバシー保護 + コンプライアンスゲート ②/④、ワンステップ `setup` + 毎日 22:00 の日報（ディスク使用量付き）、および 4 トラック出力**。  
+> **沿革**: 以下の柱を中心に設計: **A・B 両側のハーネス非依存、オニオン層による更新耐性、最小事前知識（Minimal-Prior）の忠実性、デフォルトの Brotli q6 可逆圧縮ストレージ、3 層ブラックリストによるプライバシー保護 + コンプライアンスゲート ②/④、ワンステップ `setup` + 毎日 22:00 の日報（ディスク使用量付き）、および 4 トラック出力**。  
 > **ステータス**: M1〜M3 の全機能および v0.4.0〜v1.0.0 の全機能——デフォルトの Brotli q6 ストレージ（`trajectory.atif.jsonl.br`, `blobs/*.br`）、`sync_events` 統合、`tool_catalogs` 重複排除、SQLite WAL 自動チェックポイント、MCP 起動時の自動圧縮および `wheelbarrow compact` / `wheelbarrow_compact`、エクスポートの `--gzip` および安全な `--trim-shell-logs`、**13 個の `wheelbarrow_*` MCP ツール**（Stdio + Streamable HTTP、組み込みの 5 分同期 & 22:00 日報付き）、コンプライアンスゲート ②/④、6 言語の完全なドキュメント——は **`v1.0.0` でリリース済み**です。コミュニティパーサーの自動サブプロセス呼び出しと M4 Local Eval Replay はロードマップに残っています。  
 > **注意**: リポジトリライセンスチェックは**同梱・参照されるオープンソース依存関係**にのみ厳格に適用されます（非 OSI 付帯条項をブロック）。作者個人の立場声明およびプロジェクト名の由来については、[MANIFESTO.md](./MANIFESTO.md) と [NAMESTORY.md](./NAMESTORY.md) をご覧ください。
 
@@ -290,8 +290,7 @@ wheelbarrowforall/
 ├── scripts/                  # clean-dist.mjs / check-licenses.ts / smoke-dist.ts
 ├── tests/                    # 6 test suites (31 tests)
 ├── docs/
-│   ├── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
-│   └── archive/              # Historical archive: design-v1-dsh-antigravity.md
+│   └── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6-language docs (MANIFESTO / NAMESTORY / 101 / design-v2 / explained)
 ├── LICENSE                   # Pure standard MIT License (© 2026 MUXIAO)
 ├── MANIFESTO.md              # Non-binding author stance
 ├── NAMESTORY.md              # The 1948 Huaihai Campaign wheelbarrow story

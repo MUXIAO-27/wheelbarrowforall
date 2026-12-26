@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a bug in trajectory-harvester
+about: Report a bug in Wheelbarrow (wheelbarrowforall)
 title: "[bug] "
 labels: bug
 ---
@@ -8,7 +8,7 @@ labels: bug
 ## Environment
 - OS:
 - Node.js version:
-- Harvester version (`harvester status`):
+- Wheelbarrow version (`wheelbarrow status`):
 - Harness involved (Antigravity / Codex / Claude Code / DSH / OpenCode / other):
 
 ## Steps to Reproduce

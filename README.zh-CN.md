@@ -150,7 +150,6 @@ npm pack --dry-run
 | [docs/zh-CN/user-guide-101.md](./docs/zh-CN/user-guide-101.md) | 大一新生极简使用手册（`v1.0.0`） |
 | [docs/zh-CN/design-v2-universal.md](./docs/zh-CN/design-v2-universal.md) | 通用洋葱架构与工程开发规范（`v1.0.0`） |
 | [docs/zh-CN/design-explained-101.md](./docs/zh-CN/design-explained-101.md) | 模块设计通俗讲解（`v1.0.0`） |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *历史归档*：早期 v1 设计稿（仅保留中文） |
 
 ## 许可证、立场声明与免责声明
 

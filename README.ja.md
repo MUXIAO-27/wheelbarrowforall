@@ -153,7 +153,6 @@ npm pack --dry-run
 | [docs/ja/user-guide-101.md](./docs/ja/user-guide-101.md) | 初心者向けクイックスタートガイド（`v1.0.0`） |
 | [docs/ja/design-v2-universal.md](./docs/ja/design-v2-universal.md) | 汎用オニオンアーキテクチャと実装仕様（`v1.0.0`） |
 | [docs/ja/design-explained-101.md](./docs/ja/design-explained-101.md) | やさしく解説するモジュール別設計ガイド（`v1.0.0`） |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *歴史的アーカイブ*: 初期 v1 ドラフト（中国語） |
 
 ## 後方互換性（`@muxiao/wheelbarrow` / `trajectory-harvester` から）
 

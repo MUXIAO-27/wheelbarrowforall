@@ -3,7 +3,7 @@
 # 小推车 Wheelbarrow v2 架构与开发文档（通用抗更新版 · v1.0.0）
 
 > **项目名**：**小推车 / Wheelbarrow**（npm：**`wheelbarrowforall`**，GitHub：`MUXIAO-27/wheelbarrowforall`，当前正式发布版本：**`v1.0.0`**）  
-> **版本演进**：本文在 [design-v1-dsh-antigravity.md](../archive/design-v1-dsh-antigravity.md)（历史归档）的基础上重构，核心目标为：**双端零假设（任意 Harness A ↔ 任意 Harness B）、洋葱分层抗更新、最小先验高保真、默认 Brotli q6 无损压缩存储、三层黑名单隐私 + 合规安检门 ②/④、一步 `setup` + 22:00 确定性日报（含磁盘占用）、四轨导出**。  
+> **版本演进**：核心架构目标为：**双端零假设（任意 Harness A ↔ 任意 Harness B）、洋葱分层抗更新、最小先验高保真、默认 Brotli q6 无损压缩存储、三层黑名单隐私 + 合规安检门 ②/④、一步 `setup` + 22:00 确定性日报（含磁盘占用）、四轨导出**。  
 > **实现状态说明**：M1–M3 全部核心能力以及 v0.4.0–v1.0.0 全部特性——默认 Brotli q6 无损压缩（`trajectory.atif.jsonl.br`、`blobs/*.br`）、`sync_events` 收拢 `stream.atif-e.jsonl`、`tool_catalogs` 工具清单去重、SQLite WAL 自动 checkpoint、MCP 启动自动无损压缩与 `wheelbarrow compact` / `wheelbarrow_compact`、导出 `--gzip` 与安全 `--trim-shell-logs`、**13 个 `wheelbarrow_*` MCP 工具**（Stdio + Streamable HTTP，内置零侵入 5 分钟同步与 22:00 自动日报）、合规安检门 ②④、6 语全量文档——均已在 **`v1.0.0`** 实现；社区解析器自动子进程调用与 M4 Local Eval Replay 仍属 Roadmap。  
 > **说明**：仓库内许可证检查仅针对**本项目依赖与引入的开源组件**（避免非 OSI/Rider 传染）；关于作者个人立场与项目命名故事请分别参阅 [MANIFESTO.md](./MANIFESTO.md) 与 [NAMESTORY.md](./NAMESTORY.md)。
 
@@ -300,8 +300,7 @@ wheelbarrowforall/
 ├── scripts/                  # clean-dist.mjs / check-licenses.ts / smoke-dist.ts
 ├── tests/                    # 6 组单元/集成/回归测试（31 条用例）
 ├── docs/
-│   ├── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6 语对称文档（MANIFESTO / NAMESTORY / 101 / design-v2 / explained）
-│   └── archive/              # 历史归档：design-v1-dsh-antigravity.md
+│   └── zh-CN/ en/ fr/ ru/ ja/ ko/  # 6 语对称文档（MANIFESTO / NAMESTORY / 101 / design-v2 / explained）
 ├── LICENSE                   # 纯标准 MIT License（© 2026 MUXIAO）
 ├── MANIFESTO.md              # 作者立场宣言（非法律约束，不修改 MIT 授权）
 ├── NAMESTORY.md              # 项目命名故事（1948 淮海战役小推车）

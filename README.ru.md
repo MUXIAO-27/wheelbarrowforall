@@ -153,7 +153,6 @@ npm pack --dry-run
 | [docs/ru/user-guide-101.md](./docs/ru/user-guide-101.md) | Дружественное для новичков руководство по быстрому старту (`v1.0.0`) |
 | [docs/ru/design-v2-universal.md](./docs/ru/design-v2-universal.md) | Универсальная «луковичная» архитектура и спецификация реализации (`v1.0.0`) |
 | [docs/ru/design-explained-101.md](./docs/ru/design-explained-101.md) | Понятный разбор архитектуры модуль за модулем (`v1.0.0`) |
-| [docs/archive/design-v1-dsh-antigravity.md](./docs/archive/design-v1-dsh-antigravity.md) | *Исторический архив*: ранний черновик v1 (на китайском) |
 
 ## Обратная совместимость (с `@muxiao/wheelbarrow` / `trajectory-harvester`)
 
