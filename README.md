@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](./package.json)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![CI](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml/badge.svg)](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml)
 
 **Local-first, harness-agnostic coding agent trajectory collector**, privacy & compliance guard, **0-LLM Roundtrip** retargeter, **default Brotli q6 lossless storage**, daily 22:00 reporter (with disk usage), and 4-track exporter (`cleaned.atif.jsonl` / `sft.jsonl` / `dpo.jsonl` / `skills/*/SKILL.md`, optional `--gzip` & safe `--trim-shell-logs`).
 
@@ -17,11 +18,11 @@
 ## Install (`wheelbarrowforall`)
 
 ```bash
-# Global npm install (gives you `wheelbarrow`, `wb`, and `wheelbarrow-mcp`)
-npm install -g wheelbarrowforall
+# One-line global install directly from GitHub (gives you `wheelbarrow`, `wb`, `wheelbarrowforall`, and `wheelbarrow-mcp`)
+npm install -g github:MUXIAO-27/wheelbarrowforall
 
 # Or run directly without global install
-npx wheelbarrowforall --help
+npx github:MUXIAO-27/wheelbarrowforall --help
 ```
 
 *(Requires **Node.js `>= 22.5.0`**. Older `@muxiao/wheelbarrow` and `trajectory-harvester` data directories remain seamlessly compatible.)*
@@ -34,7 +35,7 @@ Don't want to touch a terminal? After connecting Wheelbarrow to your Harness A (
 
 | What you want to do | Copy & paste this to your AI assistant |
 | :--- | :--- |
-| **Install & set up (one step)** | `Install wheelbarrowforall locally, run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
+| **Install & set up (one step)** | `Install github:MUXIAO-27/wheelbarrowforall globally (npm install -g github:MUXIAO-27/wheelbarrowforall), run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
 | **Check status** | `Check Wheelbarrow status: how many sessions were captured, is the background watcher running, is the 22:00 daily report enabled, and how much disk space is used?` |
 | **Sync recent work** | `Use Wheelbarrow to sync my coding trajectories from the past 24 hours in this workspace.` |
 | **Force full re-sync** | `Run a forced Wheelbarrow sync (force: true) for the past 7 days and show me any warnings.` |
@@ -53,7 +54,7 @@ Don't want to touch a terminal? After connecting Wheelbarrow to your Harness A (
 ## One-Step Setup (CLI)
 
 ```bash
-# If installed globally via `npm install -g wheelbarrowforall`:
+# If installed globally via `npm install -g github:MUXIAO-27/wheelbarrowforall`:
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

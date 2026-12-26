@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](./package.json)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![CI](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml/badge.svg)](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml)
 
 **Collecteur de trajectoires d'agents de code local-first et indépendant des harness**, garde-fou de confidentialité et de conformité, réadaptateur **Roundtrip 0-LLM**, **stockage sans perte Brotli q6 par défaut**, rapport quotidien à 22:00 (avec utilisation du disque) et exportateur sur 4 pistes (`cleaned.atif.jsonl` / `sft.jsonl` / `dpo.jsonl` / `skills/*/SKILL.md`, avec options `--gzip` et `--trim-shell-logs` sécurisé).
 
@@ -17,11 +18,11 @@
 ## Installation (`wheelbarrowforall`)
 
 ```bash
-# Global npm install (gives you `wheelbarrow`, `wb`, and `wheelbarrow-mcp`)
-npm install -g wheelbarrowforall
+# Installation globale en une ligne depuis GitHub (fournit `wheelbarrow`, `wb`, `wheelbarrowforall` et `wheelbarrow-mcp`)
+npm install -g github:MUXIAO-27/wheelbarrowforall
 
-# Or run directly without global install
-npx wheelbarrowforall --help
+# Ou exécuter directement sans installation globale
+npx github:MUXIAO-27/wheelbarrowforall --help
 ```
 
 *(Nécessite **Node.js `>= 22.5.0`**. Les anciens répertoires de données `@muxiao/wheelbarrow` et `trajectory-harvester` restent entièrement compatibles.)*
@@ -34,7 +35,7 @@ Vous ne voulez pas toucher au terminal ? Après avoir connecté Wheelbarrow à v
 
 | Ce que vous voulez faire | Copiez-collez ceci à votre assistant IA |
 | :--- | :--- |
-| **Installer et configurer (en une étape)** | `Installe wheelbarrowforall en local, exécute "wheelbarrow setup --host <your-host> --workspace .", et explique-moi comment désactiver à tout moment le watcher d'arrière-plan et le rapport quotidien de 22:00.` |
+| **Installer et configurer (en une étape)** | `Installe github:MUXIAO-27/wheelbarrowforall globalement (npm install -g github:MUXIAO-27/wheelbarrowforall), exécute "wheelbarrow setup --host <your-host> --workspace .", et explique-moi comment désactiver à tout moment le watcher d'arrière-plan et le rapport quotidien de 22:00.` |
 | **Vérifier le statut** | `Vérifie le statut de Wheelbarrow : combien de sessions ont été capturées, le watcher d'arrière-plan est-il actif, le rapport quotidien de 22:00 est-il activé et quel espace disque est utilisé ?` |
 | **Synchroniser le travail récent** | `Utilise Wheelbarrow pour synchroniser mes trajectoires de code des dernières 24 heures dans cet espace de travail.` |
 | **Forcer une resynchronisation complète** | `Lance une synchronisation Wheelbarrow forcée (force: true) pour les 7 derniers jours et affiche les éventuels avertissements.` |
@@ -53,7 +54,7 @@ Vous ne voulez pas toucher au terminal ? Après avoir connecté Wheelbarrow à v
 ## Configuration en une étape (CLI)
 
 ```bash
-# If installed globally via `npm install -g wheelbarrowforall`:
+# Si installé globalement via `npm install -g github:MUXIAO-27/wheelbarrowforall` :
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

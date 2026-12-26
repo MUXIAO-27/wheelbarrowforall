@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](./package.json)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![CI](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml/badge.svg)](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml)
 
 **纯本地、双端通用的 AI 编程轨迹采集器与数据集打包工具**：把你在 **Antigravity / Codex CLI / Claude Code** 里和强模型协作的过程，用“小推车”安全拉回本地，**默认 Brotli q6 无损压缩存储**，经过脱敏与合规安检后，一键导出 **4 份现成文件**：`cleaned.atif.jsonl`、`sft.jsonl`、`dpo.jsonl`、`skills/*/SKILL.md`（支持 `--gzip` 出 `.jsonl.gz` 与安全 `--trim-shell-logs`）。
 
@@ -17,11 +18,11 @@
 ## 安装（`wheelbarrowforall`）
 
 ```bash
-# 全局安装（装完获得 `wheelbarrow`、`wb`、`wheelbarrow-mcp` 命令）
-npm install -g wheelbarrowforall
+# 从 GitHub 一键全局安装（装完获得 `wheelbarrow`、`wb`、`wheelbarrowforall`、`wheelbarrow-mcp` 命令）
+npm install -g github:MUXIAO-27/wheelbarrowforall
 
 # 或者免全局安装直接运行
-npx wheelbarrowforall --help
+npx github:MUXIAO-27/wheelbarrowforall --help
 ```
 
 *（环境要求：**Node.js `>= 22.5.0`**。平滑兼容旧版 `@muxiao/wheelbarrow` 与 `trajectory-harvester` 数据目录。）*
@@ -34,7 +35,7 @@ npx wheelbarrowforall --help
 
 | 你想干嘛 | 直接复制发给 AI 的一句话 |
 | :--- | :--- |
-| **一步安装并开启** | `帮我在本机安装 wheelbarrowforall，执行 "wheelbarrow setup --host <你的工具名> --workspace ."，同时告诉我以后怎么随时关闭后台监听和晚上 10 点的自动日报。` |
+| **一步安装并开启** | `帮我通过 "npm install -g github:MUXIAO-27/wheelbarrowforall" 在本机全局安装，执行 "wheelbarrow setup --host <你的工具名> --workspace ."，同时告诉我以后怎么随时关闭后台监听和晚上 10 点的自动日报。` |
 | **看小推车状态** | `帮我查一下小推车现在的运行状态：收了多少条记录、后台监听开着吗、每晚 10 点的日报开着吗、占了多少磁盘空间？` |
 | **手动收车同步** | `用小推车把过去 24 小时在这个项目里的工作记录同步进来。` |
 | **升级后强制重扫** | `用小推车对过去 7 天执行一次强制同步（force: true），看看有没有警告。` |
@@ -53,7 +54,7 @@ npx wheelbarrowforall --help
 ## 一步启动（命令行方式）
 
 ```powershell
-# 如果已全局安装 `npm install -g wheelbarrowforall`：
+# 如果已全局安装 `npm install -g github:MUXIAO-27/wheelbarrowforall`：
 wheelbarrow setup --host dsh --workspace .
 
 # 源码构建方式（零运行时依赖）：

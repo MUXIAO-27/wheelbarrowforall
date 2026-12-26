@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](./package.json)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![CI](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml/badge.svg)](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml)
 
 **ローカルファーストかつハーネス非依存のコーディングエージェント軌跡（Trajectory）コレクター**。プライバシー・コンプライアンス保護、**0-LLM Roundtrip** リターゲター、**デフォルトの Brotli q6 可逆圧縮ストレージ**、毎日 22:00 のローカル日報（ディスク使用量付き）、および 4 トラック出力（`cleaned.atif.jsonl` / `sft.jsonl` / `dpo.jsonl` / `skills/*/SKILL.md`、任意の `--gzip` と安全な `--trim-shell-logs`）を備えています。
 
@@ -17,11 +18,11 @@
 ## インストール (`wheelbarrowforall`)
 
 ```bash
-# Global npm install (gives you `wheelbarrow`, `wb`, and `wheelbarrow-mcp`)
-npm install -g wheelbarrowforall
+# GitHub からワンライナーでグローバルインストール（`wheelbarrow` / `wb` / `wheelbarrowforall` / `wheelbarrow-mcp` を追加）
+npm install -g github:MUXIAO-27/wheelbarrowforall
 
-# Or run directly without global install
-npx wheelbarrowforall --help
+# またはグローバルインストールなしで直接実行
+npx github:MUXIAO-27/wheelbarrowforall --help
 ```
 
 *(**Node.js `>= 22.5.0`** が必要です。旧 `@muxiao/wheelbarrow` および `trajectory-harvester` のデータディレクトリとは引き続きシームレスに互換性があります。)*
@@ -34,7 +35,7 @@ npx wheelbarrowforall --help
 
 | やりたいこと | AI アシスタントにコピペする内容 |
 | :--- | :--- |
-| **インストールとセットアップ（ワンステップ）** | `wheelbarrowforall をローカルにインストールして "wheelbarrow setup --host <your-host> --workspace ." を実行し、バックグラウンド監視と 22:00 の日報をいつでも停止する方法を教えてください。` |
+| **インストールとセットアップ（ワンステップ）** | `"npm install -g github:MUXIAO-27/wheelbarrowforall" でグローバルにインストールして "wheelbarrow setup --host <your-host> --workspace ." を実行し、バックグラウンド監視と 22:00 の日報をいつでも停止する方法を教えてください。` |
 | **ステータス確認** | `Wheelbarrow のステータスを確認してください。何件のセッションが収集されたか、バックグラウンド監視は動作中か、22:00 の日報は有効か、ディスク容量をどれくらい使っているか教えてください。` |
 | **最近の作業を同期** | `Wheelbarrow を使って、このワークスペースの過去 24 時間のコーディング軌跡を同期してください。` |
 | **強制フル再同期** | `過去 7 日分について Wheelbarrow の強制同期 (force: true) を実行し、警告があれば教えてください。` |
@@ -53,7 +54,7 @@ npx wheelbarrowforall --help
 ## ワンステップセットアップ（CLI）
 
 ```bash
-# If installed globally via `npm install -g wheelbarrowforall`:
+# `npm install -g github:MUXIAO-27/wheelbarrowforall` でグローバルインストールした場合:
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

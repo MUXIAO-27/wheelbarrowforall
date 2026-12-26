@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](./package.json)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![CI](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml/badge.svg)](https://github.com/MUXIAO-27/wheelbarrowforall/actions/workflows/ci.yml)
 
 **Локальный, независимый от харнесса сборщик траекторий coding-агентов**, защита конфиденциальности и комплаенса, перекомпиляция с верификацией **0-LLM Roundtrip**, **сжатие без потерь Brotli q6 по умолчанию**, ежедневный отчёт в 22:00 (с учётом использования диска) и 4-трековый экспорт (`cleaned.atif.jsonl` / `sft.jsonl` / `dpo.jsonl` / `skills/*/SKILL.md`, опционально `--gzip` и безопасный `--trim-shell-logs`).
 
@@ -17,11 +18,11 @@
 ## Установка (`wheelbarrowforall`)
 
 ```bash
-# Global npm install (gives you `wheelbarrow`, `wb`, and `wheelbarrow-mcp`)
-npm install -g wheelbarrowforall
+# Глобальная установка одной строкой с GitHub (даёт `wheelbarrow`, `wb`, `wheelbarrowforall` и `wheelbarrow-mcp`)
+npm install -g github:MUXIAO-27/wheelbarrowforall
 
-# Or run directly without global install
-npx wheelbarrowforall --help
+# Или запуск напрямую без глобальной установки
+npx github:MUXIAO-27/wheelbarrowforall --help
 ```
 
 *(Требуется **Node.js `>= 22.5.0`**. Более старые каталоги данных `@muxiao/wheelbarrow` и `trajectory-harvester` остаются полностью совместимыми.)*
@@ -34,7 +35,7 @@ npx wheelbarrowforall --help
 
 | Что вы хотите сделать | Скопируйте и вставьте это своему AI-ассистенту |
 | :--- | :--- |
-| **Установить и настроить (в один шаг)** | `Install wheelbarrowforall locally, run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
+| **Установить и настроить (в один шаг)** | `Install github:MUXIAO-27/wheelbarrowforall globally (npm install -g github:MUXIAO-27/wheelbarrowforall), run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
 | **Проверить статус** | `Check Wheelbarrow status: how many sessions were captured, is the background watcher running, is the 22:00 daily report enabled, and how much disk space is used?` |
 | **Синхронизировать недавнюю работу** | `Use Wheelbarrow to sync my coding trajectories from the past 24 hours in this workspace.` |
 | **Принудительная полная синхронизация** | `Run a forced Wheelbarrow sync (force: true) for the past 7 days and show me any warnings.` |
@@ -53,7 +54,7 @@ npx wheelbarrowforall --help
 ## Настройка в один шаг (CLI)
 
 ```bash
-# If installed globally via `npm install -g wheelbarrowforall`:
+# Если установлено глобально через `npm install -g github:MUXIAO-27/wheelbarrowforall`:
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

@@ -21,11 +21,11 @@ Wheelbarrow を **100% ローカルの自動学習アシスタント**（クラ�
 
 ### ステップ 1: インストール／ビルドと初期化
 
-npm で **`wheelbarrowforall`** をグローバルインストールするか、ソースからビルドします（Windows PowerShell では、実行ポリシーで `npm.ps1` がブロックされている場合でも `.\wheelbarrow.cmd` が動作します。それ以外の場合は `& 'C:\Program Files\nodejs\npm.cmd'` を使用してください）。
+GitHub から **`wheelbarrowforall`** をワンライナーでグローバルインストールするか、ソースからビルドします（Windows PowerShell では、実行ポリシーで `npm.ps1` がブロックされている場合でも `.\wheelbarrow.cmd` が動作します。それ以外の場合は `& 'C:\Program Files\nodejs\npm.cmd'` を使用してください）。
 
 ```powershell
-# Option 1: Install globally from npm (recommended)
-npm install -g wheelbarrowforall
+# Option 1: One-line global install from GitHub (recommended)
+npm install -g github:MUXIAO-27/wheelbarrowforall
 wheelbarrow init
 
 # Option 2: Build from source (zero runtime dependencies)

@@ -21,11 +21,11 @@
 
 ### Шаг 1: Установка / сборка и инициализация
 
-Установите **`wheelbarrowforall`** глобально через npm или соберите из исходников (в Windows PowerShell команда `.\wheelbarrow.cmd` работает даже тогда, когда `npm.ps1` заблокирован политикой выполнения; в противном случае используйте `& 'C:\Program Files\nodejs\npm.cmd'`):
+Установите **`wheelbarrowforall`** глобально напрямую с GitHub или соберите из исходников (в Windows PowerShell команда `.\wheelbarrow.cmd` работает даже тогда, когда `npm.ps1` заблокирован политикой выполнения; в противном случае используйте `& 'C:\Program Files\nodejs\npm.cmd'`):
 
 ```powershell
-# Option 1: Install globally from npm (recommended)
-npm install -g wheelbarrowforall
+# Option 1: One-line global install from GitHub (recommended)
+npm install -g github:MUXIAO-27/wheelbarrowforall
 wheelbarrow init
 
 # Option 2: Build from source (zero runtime dependencies)
