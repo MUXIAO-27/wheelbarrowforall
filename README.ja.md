@@ -18,11 +18,11 @@
 ## インストール (`wheelbarrowforall`)
 
 ```bash
-# GitHub からワンライナーでグローバルインストール（`wheelbarrow` / `wb` / `wheelbarrowforall` / `wheelbarrow-mcp` を追加）
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# ビルド済み GitHub Release アーカイブからワンライナーでグローバルインストール（git・ビルド不要、`wheelbarrow` / `wb` / `wheelbarrowforall` / `wheelbarrow-mcp` を追加）
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 
 # またはグローバルインストールなしで直接実行
-npx github:MUXIAO-27/wheelbarrowforall --help
+npx https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz --help
 ```
 
 *(**Node.js `>= 22.5.0`** が必要です。旧 `@muxiao/wheelbarrow` および `trajectory-harvester` のデータディレクトリとは引き続きシームレスに互換性があります。)*
@@ -35,7 +35,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 
 | やりたいこと | AI アシスタントにコピペする内容 |
 | :--- | :--- |
-| **インストールとセットアップ（ワンステップ）** | `"npm install -g github:MUXIAO-27/wheelbarrowforall" でグローバルにインストールして "wheelbarrow setup --host <your-host> --workspace ." を実行し、バックグラウンド監視と 22:00 の日報をいつでも停止する方法を教えてください。` |
+| **インストールとセットアップ（ワンステップ）** | `"npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz" でグローバルにインストールして "wheelbarrow setup --host <your-host> --workspace ." を実行し、バックグラウンド監視と 22:00 の日報をいつでも停止する方法を教えてください。` |
 | **ステータス確認** | `Wheelbarrow のステータスを確認してください。何件のセッションが収集されたか、バックグラウンド監視は動作中か、22:00 の日報は有効か、ディスク容量をどれくらい使っているか教えてください。` |
 | **最近の作業を同期** | `Wheelbarrow を使って、このワークスペースの過去 24 時間のコーディング軌跡を同期してください。` |
 | **強制フル再同期** | `過去 7 日分について Wheelbarrow の強制同期 (force: true) を実行し、警告があれば教えてください。` |
@@ -54,7 +54,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 ## ワンステップセットアップ（CLI）
 
 ```bash
-# `npm install -g github:MUXIAO-27/wheelbarrowforall` でグローバルインストールした場合:
+# GitHub Release アーカイブからグローバルインストールした場合:
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

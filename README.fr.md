@@ -18,11 +18,11 @@
 ## Installation (`wheelbarrowforall`)
 
 ```bash
-# Installation globale en une ligne depuis GitHub (fournit `wheelbarrow`, `wb`, `wheelbarrowforall` et `wheelbarrow-mcp`)
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# Installation globale en une ligne depuis l'archive GitHub Release précompilée (sans git ni compilation ; fournit `wheelbarrow`, `wb`, `wheelbarrowforall` et `wheelbarrow-mcp`)
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 
 # Ou exécuter directement sans installation globale
-npx github:MUXIAO-27/wheelbarrowforall --help
+npx https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz --help
 ```
 
 *(Nécessite **Node.js `>= 22.5.0`**. Les anciens répertoires de données `@muxiao/wheelbarrow` et `trajectory-harvester` restent entièrement compatibles.)*
@@ -35,7 +35,7 @@ Vous ne voulez pas toucher au terminal ? Après avoir connecté Wheelbarrow à v
 
 | Ce que vous voulez faire | Copiez-collez ceci à votre assistant IA |
 | :--- | :--- |
-| **Installer et configurer (en une étape)** | `Installe github:MUXIAO-27/wheelbarrowforall globalement (npm install -g github:MUXIAO-27/wheelbarrowforall), exécute "wheelbarrow setup --host <your-host> --workspace .", et explique-moi comment désactiver à tout moment le watcher d'arrière-plan et le rapport quotidien de 22:00.` |
+| **Installer et configurer (en une étape)** | `Installe Wheelbarrow globalement (npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz), exécute "wheelbarrow setup --host <your-host> --workspace .", et explique-moi comment désactiver à tout moment le watcher d'arrière-plan et le rapport quotidien de 22:00.` |
 | **Vérifier le statut** | `Vérifie le statut de Wheelbarrow : combien de sessions ont été capturées, le watcher d'arrière-plan est-il actif, le rapport quotidien de 22:00 est-il activé et quel espace disque est utilisé ?` |
 | **Synchroniser le travail récent** | `Utilise Wheelbarrow pour synchroniser mes trajectoires de code des dernières 24 heures dans cet espace de travail.` |
 | **Forcer une resynchronisation complète** | `Lance une synchronisation Wheelbarrow forcée (force: true) pour les 7 derniers jours et affiche les éventuels avertissements.` |
@@ -54,7 +54,7 @@ Vous ne voulez pas toucher au terminal ? Après avoir connecté Wheelbarrow à v
 ## Configuration en une étape (CLI)
 
 ```bash
-# Si installé globalement via `npm install -g github:MUXIAO-27/wheelbarrowforall` :
+# Si installé globalement depuis l'archive GitHub Release :
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

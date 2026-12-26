@@ -24,8 +24,8 @@
 你可以直接从 GitHub 一键全局安装 **`wheelbarrowforall`**，也可以从源码构建（Windows PowerShell 可直接用 `.\wheelbarrow.cmd`，不受 `npm.ps1` 限制；如遇 `npm.ps1` 被拦截，可用 `& 'C:\Program Files\nodejs\npm.cmd'`）：
 
 ```powershell
-# 方式 1：从 GitHub 一键全局安装（推荐）
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# 方式 1：从 GitHub Release 预构建包一键全局安装（推荐，免 git、免编译）
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 wheelbarrow init
 
 # 方式 2：从源码仓库构建（零运行时依赖）

@@ -24,8 +24,8 @@ Think of Wheelbarrow as a **100% local automatic study assistant** (it never upl
 Install **`wheelbarrowforall`** globally directly from GitHub or build from source (on Windows PowerShell, `.\wheelbarrow.cmd` works even when `npm.ps1` is blocked by execution policy; otherwise use `& 'C:\Program Files\nodejs\npm.cmd'`):
 
 ```powershell
-# Option 1: One-line global install from GitHub (recommended)
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# Option 1: One-line global install from prebuilt GitHub Release tarball (recommended, no git/build needed)
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 wheelbarrow init
 
 # Option 2: Build from source (zero runtime dependencies)

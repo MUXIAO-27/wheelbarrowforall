@@ -18,11 +18,11 @@
 ## 설치 (`wheelbarrowforall`)
 
 ```bash
-# GitHub에서 한 줄로 전역 설치 (`wheelbarrow`, `wb`, `wheelbarrowforall`, `wheelbarrow-mcp` 명령어 제공)
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# 사전 빌드된 GitHub Release 아카이브에서 한 줄로 전역 설치 (git·빌드 불필요, `wheelbarrow`, `wb`, `wheelbarrowforall`, `wheelbarrow-mcp` 명령어 제공)
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 
 # 또는 전역 설치 없이 바로 실행
-npx github:MUXIAO-27/wheelbarrowforall --help
+npx https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz --help
 ```
 
 *(**Node.js `>= 22.5.0`**이 필요합니다. 기존 `@muxiao/wheelbarrow` 및 `trajectory-harvester` 데이터 디렉터리와 원활하게 호환됩니다.)*
@@ -35,7 +35,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 
 | 원하는 작업 | AI 어시스턴트에 복사해 붙여넣기 |
 | :--- | :--- |
-| **설치 및 설정 (원스텝)** | `"npm install -g github:MUXIAO-27/wheelbarrowforall"로 전역 설치하고 "wheelbarrow setup --host <your-host> --workspace ."를 실행해 줘. 그리고 백그라운드 워처와 22:00 일일 리포트를 언제든 끄는 방법도 알려 줘.` |
+| **설치 및 설정 (원스텝)** | `"npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz"로 전역 설치하고 "wheelbarrow setup --host <your-host> --workspace ."를 실행해 줘. 그리고 백그라운드 워처와 22:00 일일 리포트를 언제든 끄는 방법도 알려 줘.` |
 | **상태 확인** | `Wheelbarrow 상태를 확인해 줘: 수집된 세션 수, 백그라운드 워처 실행 여부, 22:00 일일 리포트 활성화 여부, 디스크 사용량을 알려 줘.` |
 | **최근 작업 동기화** | `Wheelbarrow를 사용해 이 워크스페이스에서 지난 24시간 동안의 코딩 궤적을 동기화해 줘.` |
 | **강제 전체 재동기화** | `지난 7일간 Wheelbarrow 강제 동기화(force: true)를 실행하고 경고가 있으면 보여 줘.` |
@@ -54,7 +54,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 ## 원스텝 설정 (CLI)
 
 ```bash
-# `npm install -g github:MUXIAO-27/wheelbarrowforall`로 전역 설치한 경우:
+# GitHub Release 아카이브로 전역 설치한 경우:
 wheelbarrow setup --host dsh --workspace .
 
 # 또는 소스에서 빌드 (런타임 의존성 제로):

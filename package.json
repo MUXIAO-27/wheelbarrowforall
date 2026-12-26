@@ -59,7 +59,6 @@
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
     "build": "node scripts/clean-dist.mjs && tsc -p tsconfig.json",
-    "prepare": "npm run build",
     "prepublishOnly": "npm run typecheck && npm run build && npm run license-check && npm test && npm run test:dist",
     "license-check": "node dist/scripts/check-licenses.js",
     "test": "node --no-warnings --test tests/core-and-cleaner.test.ts tests/shadow-snapshot.test.ts tests/adapters.test.ts tests/proxy-otel.test.ts tests/retarget-roundtrip-export.test.ts tests/mcp-cli-e2e.test.ts",

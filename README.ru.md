@@ -18,11 +18,11 @@
 ## Установка (`wheelbarrowforall`)
 
 ```bash
-# Глобальная установка одной строкой с GitHub (даёт `wheelbarrow`, `wb`, `wheelbarrowforall` и `wheelbarrow-mcp`)
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# Глобальная установка одной строкой из готового архива GitHub Release (без git и сборки; даёт `wheelbarrow`, `wb`, `wheelbarrowforall` и `wheelbarrow-mcp`)
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 
 # Или запуск напрямую без глобальной установки
-npx github:MUXIAO-27/wheelbarrowforall --help
+npx https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz --help
 ```
 
 *(Требуется **Node.js `>= 22.5.0`**. Более старые каталоги данных `@muxiao/wheelbarrow` и `trajectory-harvester` остаются полностью совместимыми.)*
@@ -35,7 +35,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 
 | Что вы хотите сделать | Скопируйте и вставьте это своему AI-ассистенту |
 | :--- | :--- |
-| **Установить и настроить (в один шаг)** | `Install github:MUXIAO-27/wheelbarrowforall globally (npm install -g github:MUXIAO-27/wheelbarrowforall), run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
+| **Установить и настроить (в один шаг)** | `Install Wheelbarrow globally (npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz), run "wheelbarrow setup --host <your-host> --workspace .", and tell me how to turn off the background watcher and 22:00 daily report anytime.` |
 | **Проверить статус** | `Check Wheelbarrow status: how many sessions were captured, is the background watcher running, is the 22:00 daily report enabled, and how much disk space is used?` |
 | **Синхронизировать недавнюю работу** | `Use Wheelbarrow to sync my coding trajectories from the past 24 hours in this workspace.` |
 | **Принудительная полная синхронизация** | `Run a forced Wheelbarrow sync (force: true) for the past 7 days and show me any warnings.` |
@@ -54,7 +54,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 ## Настройка в один шаг (CLI)
 
 ```bash
-# Если установлено глобально через `npm install -g github:MUXIAO-27/wheelbarrowforall`:
+# Если установлено глобально из архива GitHub Release:
 wheelbarrow setup --host dsh --workspace .
 
 # Or build from source (zero runtime dependencies):

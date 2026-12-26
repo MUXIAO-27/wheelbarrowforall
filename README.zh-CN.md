@@ -18,11 +18,11 @@
 ## 安装（`wheelbarrowforall`）
 
 ```bash
-# 从 GitHub 一键全局安装（装完获得 `wheelbarrow`、`wb`、`wheelbarrowforall`、`wheelbarrow-mcp` 命令）
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# 从 GitHub Release 预构建包一键全局安装（免 git、免编译；装完获得 `wheelbarrow`、`wb`、`wheelbarrowforall`、`wheelbarrow-mcp` 命令）
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 
 # 或者免全局安装直接运行
-npx github:MUXIAO-27/wheelbarrowforall --help
+npx https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz --help
 ```
 
 *（环境要求：**Node.js `>= 22.5.0`**。平滑兼容旧版 `@muxiao/wheelbarrow` 与 `trajectory-harvester` 数据目录。）*
@@ -35,7 +35,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 
 | 你想干嘛 | 直接复制发给 AI 的一句话 |
 | :--- | :--- |
-| **一步安装并开启** | `帮我通过 "npm install -g github:MUXIAO-27/wheelbarrowforall" 在本机全局安装，执行 "wheelbarrow setup --host <你的工具名> --workspace ."，同时告诉我以后怎么随时关闭后台监听和晚上 10 点的自动日报。` |
+| **一步安装并开启** | `帮我通过 "npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz" 在本机全局安装，执行 "wheelbarrow setup --host <你的工具名> --workspace ."，同时告诉我以后怎么随时关闭后台监听和晚上 10 点的自动日报。` |
 | **看小推车状态** | `帮我查一下小推车现在的运行状态：收了多少条记录、后台监听开着吗、每晚 10 点的日报开着吗、占了多少磁盘空间？` |
 | **手动收车同步** | `用小推车把过去 24 小时在这个项目里的工作记录同步进来。` |
 | **升级后强制重扫** | `用小推车对过去 7 天执行一次强制同步（force: true），看看有没有警告。` |
@@ -54,7 +54,7 @@ npx github:MUXIAO-27/wheelbarrowforall --help
 ## 一步启动（命令行方式）
 
 ```powershell
-# 如果已全局安装 `npm install -g github:MUXIAO-27/wheelbarrowforall`：
+# 如果已通过 GitHub Release 预构建包全局安装：
 wheelbarrow setup --host dsh --workspace .
 
 # 源码构建方式（零运行时依赖）：

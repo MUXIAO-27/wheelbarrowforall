@@ -24,8 +24,8 @@
 Установите **`wheelbarrowforall`** глобально напрямую с GitHub или соберите из исходников (в Windows PowerShell команда `.\wheelbarrow.cmd` работает даже тогда, когда `npm.ps1` заблокирован политикой выполнения; в противном случае используйте `& 'C:\Program Files\nodejs\npm.cmd'`):
 
 ```powershell
-# Option 1: One-line global install from GitHub (recommended)
-npm install -g github:MUXIAO-27/wheelbarrowforall
+# Option 1: One-line global install from prebuilt GitHub Release tarball (recommended, no git/build needed)
+npm install -g https://github.com/MUXIAO-27/wheelbarrowforall/releases/download/v1.0.0/wheelbarrowforall-1.0.0.tgz
 wheelbarrow init
 
 # Option 2: Build from source (zero runtime dependencies)
