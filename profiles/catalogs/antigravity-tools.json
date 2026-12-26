@@ -1,0 +1,102 @@
+[
+  {
+    "name": "read_file",
+    "description": "Read the contents of a file.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "Path": { "type": "string" },
+        "StartLine": { "type": "integer" },
+        "EndLine": { "type": "integer" }
+      },
+      "required": ["Path"]
+    }
+  },
+  {
+    "name": "write_file",
+    "description": "Create or overwrite a file.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "Path": { "type": "string" },
+        "Content": { "type": "string" },
+        "Overwrite": { "type": "boolean" }
+      },
+      "required": ["Path", "Content"]
+    }
+  },
+  {
+    "name": "edit_file",
+    "description": "Edit an existing file via exact target replacement.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "Path": { "type": "string" },
+        "Target": { "type": "string" },
+        "Replacement": { "type": "string" },
+        "Edits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Target": { "type": "string" },
+              "Replacement": { "type": "string" }
+            }
+          }
+        }
+      },
+      "required": ["Path"]
+    }
+  },
+  {
+    "name": "run_command",
+    "description": "Execute a shell command in the workspace.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "CommandLine": { "type": "string" },
+        "WaitMsBeforeAsync": { "type": "integer" },
+        "toolSummary": { "type": "string" }
+      },
+      "required": ["CommandLine", "WaitMsBeforeAsync", "toolSummary"]
+    }
+  },
+  {
+    "name": "search_web",
+    "description": "Perform a web search.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "query": { "type": "string" },
+        "domain": { "type": "string" }
+      },
+      "required": ["query"]
+    }
+  },
+  {
+    "name": "invoke_subagent",
+    "description": "Launch a subagent for a delegated task.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "TypeName": { "type": "string" },
+        "Role": { "type": "string" },
+        "Prompt": { "type": "string" }
+      },
+      "required": ["TypeName", "Role", "Prompt"]
+    }
+  },
+  {
+    "name": "call_mcp_tool",
+    "description": "Call an MCP server tool.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "ServerName": { "type": "string" },
+        "ToolName": { "type": "string" },
+        "Arguments": { "type": "object" }
+      },
+      "required": ["ServerName", "ToolName", "Arguments"]
+    }
+  }
+]

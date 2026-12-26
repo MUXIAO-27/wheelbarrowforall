@@ -1,0 +1,26 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.tgz
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local Databases & Runtime Data
+*.db
+*.db-wal
+*.db-shm
+.harvester-data/
+exports/
+*.log
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "read",
+    "description": "Read a file from disk.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "filePath": { "type": "string" },
+        "offset": { "type": "integer" },
+        "limit": { "type": "integer" }
+      },
+      "required": ["filePath"]
+    }
+  },
+  {
+    "name": "write",
+    "description": "Write content to a file.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "filePath": { "type": "string" },
+        "content": { "type": "string" }
+      },
+      "required": ["filePath", "content"]
+    }
+  },
+  {
+    "name": "edit",
+    "description": "Replace exact text inside a file.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "filePath": { "type": "string" },
+        "oldString": { "type": "string" },
+        "newString": { "type": "string" }
+      },
+      "required": ["filePath", "oldString", "newString"]
+    }
+  },
+  {
+    "name": "bash",
+    "description": "Execute a shell command.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "command": { "type": "string" }
+      },
+      "required": ["command"]
+    }
+  },
+  {
+    "name": "grep",
+    "description": "Search text patterns in files.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "pattern": { "type": "string" },
+        "path": { "type": "string" }
+      },
+      "required": ["pattern"]
+    }
+  },
+  {
+    "name": "glob",
+    "description": "Match file paths using glob patterns.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "pattern": { "type": "string" },
+        "path": { "type": "string" }
+      },
+      "required": ["pattern"]
+    }
+  },
+  {
+    "name": "task",
+    "description": "Delegate a subtask to a helper agent.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "prompt": { "type": "string" }
+      },
+      "required": ["prompt"]
+    }
+  }
+]

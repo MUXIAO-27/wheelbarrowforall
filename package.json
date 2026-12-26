@@ -1,0 +1,72 @@
+{
+  "name": "wheelbarrowforall",
+  "version": "1.0.0",
+  "description": "Wheelbarrow (小推车) — Local-first, harness-agnostic coding agent trajectory collector, privacy/compliance guard, 0-LLM Roundtrip retargeter, and 4-track exporter (ATIF v2.0 / SFT / DPO / Skill).",
+  "author": "MUXIAO",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MUXIAO-27/wheelbarrowforall.git"
+  },
+  "homepage": "https://github.com/MUXIAO-27/wheelbarrowforall#readme",
+  "bugs": {
+    "url": "https://github.com/MUXIAO-27/wheelbarrowforall/issues"
+  },
+  "keywords": [
+    "wheelbarrowforall",
+    "wheelbarrow",
+    "xiaotuiche",
+    "ai-agent",
+    "trajectory",
+    "atif",
+    "mcp",
+    "sft",
+    "dpo",
+    "pii-redaction",
+    "license-detection",
+    "coding-agent",
+    "antigravity",
+    "codex",
+    "claude-code",
+    "deepseek-harness"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "wheelbarrow": "./dist/packages/mcp-cli/src/cli.js",
+    "wb": "./dist/packages/mcp-cli/src/cli.js",
+    "wheelbarrow-mcp": "./dist/packages/mcp-cli/src/mcp-server.js"
+  },
+  "files": [
+    "dist/",
+    "profiles/",
+    "wheelbarrow.cmd",
+    "LICENSE",
+    "MANIFESTO.md",
+    "NAMESTORY.md",
+    "README.md",
+    "README.zh-CN.md",
+    "README.fr.md",
+    "README.ru.md",
+    "README.ja.md",
+    "README.ko.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "build": "node scripts/clean-dist.mjs && tsc -p tsconfig.json",
+    "prepublishOnly": "npm run typecheck && npm run build && npm run license-check && npm test && npm run test:dist",
+    "license-check": "node dist/scripts/check-licenses.js",
+    "test": "node --no-warnings --test tests/core-and-cleaner.test.ts tests/shadow-snapshot.test.ts tests/adapters.test.ts tests/proxy-otel.test.ts tests/retarget-roundtrip-export.test.ts tests/mcp-cli-e2e.test.ts",
+    "test:dist": "node dist/scripts/smoke-dist.js",
+    "cli": "node dist/packages/mcp-cli/src/cli.js",
+    "mcp": "node dist/packages/mcp-cli/src/mcp-server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

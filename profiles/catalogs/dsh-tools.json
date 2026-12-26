@@ -1,0 +1,97 @@
+[
+  {
+    "name": "read",
+    "description": "Read a file from the workspace with optional line bounds.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "path": { "type": "string", "description": "Path to file" },
+        "start_line": { "type": "integer", "description": "1-based start line" },
+        "end_line": { "type": "integer", "description": "1-based end line" }
+      },
+      "required": ["path"]
+    }
+  },
+  {
+    "name": "write",
+    "description": "Create or overwrite a file with provided content.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "path": { "type": "string" },
+        "content": { "type": "string" }
+      },
+      "required": ["path", "content"]
+    }
+  },
+  {
+    "name": "edit",
+    "description": "Replace a unique substring inside a file.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "path": { "type": "string" },
+        "old_str": { "type": "string" },
+        "new_str": { "type": "string" }
+      },
+      "required": ["path", "old_str", "new_str"]
+    }
+  },
+  {
+    "name": "bash",
+    "description": "Execute a shell command.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "command": { "type": "string" }
+      },
+      "required": ["command"]
+    }
+  },
+  {
+    "name": "grep",
+    "description": "Search text or regex across workspace files.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "pattern": { "type": "string" },
+        "path": { "type": "string" }
+      },
+      "required": ["pattern"]
+    }
+  },
+  {
+    "name": "glob",
+    "description": "Find files matching a glob pattern.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "pattern": { "type": "string" },
+        "path": { "type": "string" }
+      },
+      "required": ["pattern"]
+    }
+  },
+  {
+    "name": "web_search",
+    "description": "Search the web for documentation and current facts.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "query": { "type": "string" }
+      },
+      "required": ["query"]
+    }
+  },
+  {
+    "name": "subagent",
+    "description": "Delegate a self-contained task to a subagent.",
+    "parameters_schema": {
+      "type": "object",
+      "properties": {
+        "prompt": { "type": "string" }
+      },
+      "required": ["prompt"]
+    }
+  }
+]

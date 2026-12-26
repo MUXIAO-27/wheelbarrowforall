@@ -1,0 +1,55 @@
+# Declarative TargetProfile for OpenCode
+profile_id: opencode-default
+display_name: "OpenCode"
+target_shell: bash
+system_prompt_template: "You are OpenCode coding agent. OS={{os}}, shell={{shell}}.\nWorkspace rules:\n{{workspace_rules}}"
+tool_catalog_path: "./catalogs/opencode-tools.json"
+mcp_name_template: "{server}_{tool}"
+ignore_tools:
+  - update_focus
+  - update_steps
+
+mappings:
+  fs.read:
+    tool: read
+    args:
+      filePath: "$.path"
+      offset: "$.start_line"
+      limit: "$.line_count"
+  fs.write:
+    tool: write
+    args:
+      filePath: "$.path"
+      content: "$.content"
+  fs.edit:
+    tool: edit
+    strategy: unique_str_replace
+    args:
+      filePath: "$.path"
+      oldString: "$.old_str"
+      newString: "$.new_str"
+  fs.search_text:
+    tool: grep
+    fallback: shell.exec
+    args:
+      pattern: "$.pattern"
+      path: "$.path"
+  fs.glob:
+    tool: glob
+    fallback: shell.exec
+    args:
+      pattern: "$.pattern"
+      path: "$.path"
+  shell.exec:
+    tool: bash
+    args:
+      command: "$.command"
+  web.search:
+    tool: webfetch
+    fallback: shell.exec
+    args:
+      query: "$.query"
+  agent.delegate:
+    tool: task
+    args:
+      prompt: "$.prompt"
